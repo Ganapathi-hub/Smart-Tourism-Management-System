@@ -1,4 +1,3 @@
-
 # Smart Tourism Management System
 
 ## Project Description
@@ -20,6 +19,7 @@ It also provides an Admin Dashboard to manage users, destinations, packages and 
 ## Main Features
 
 ### User Module
+
 - User Registration and Login
 - Email Validation
 - Phone Number Validation
@@ -33,6 +33,7 @@ It also provides an Admin Dashboard to manage users, destinations, packages and 
 - Smart Destination Recommendation
 
 ### Admin Module
+
 - View All Users
 - Manage Destinations
 - Manage Tour Packages
@@ -42,7 +43,7 @@ It also provides an Admin Dashboard to manage users, destinations, packages and 
 
 ## Database
 
-MySQL database: smart_tourism
+MySQL database: `smart_tourism`
 
 ## Project Type
 

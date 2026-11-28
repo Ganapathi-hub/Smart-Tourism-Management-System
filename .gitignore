@@ -1,11 +1,9 @@
-
 # Java compiled files
 *.class
 bin/
 
-# Eclipse temporary files
+# Eclipse workspace temporary files
 .metadata/
-.settings/
 
 # Temporary files
 *.log
